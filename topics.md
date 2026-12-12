@@ -373,7 +373,7 @@
 - [antoinezambelli/forge](https://github.com/antoinezambelli/forge) - A Python framework for self-hosted LLM tool-calling and multi-step agentic workflows
 - [gi-dellav/zerostack](https://github.com/gi-dellav/zerostack) - Lightweight coding agent written in Rust, optimized for memory footprint and performance
 - [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) - The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores &gt;74% on SWE-bench verified!
-- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.
+- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
 - [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) - Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.
 - [langgenius/dify](https://github.com/langgenius/dify) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb
@@ -509,6 +509,7 @@
 
 ## ai-agents 
 
+- [romacs-org/romacs](https://github.com/romacs-org/romacs) - A Lisp machine in Rust with native agent orchestration.
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [RiccardoSottini/AffrescoUI](https://github.com/RiccardoSottini/AffrescoUI) - Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI.
@@ -523,7 +524,7 @@
 - [Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder) - An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem
 - [smol-machines/smolvm](https://github.com/smol-machines/smolvm) - An embeddable, portable, branchable virtual machine to safely run Agents locally.
-- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.
+- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.
 - [zerobootdev/zeroboot](https://github.com/zerobootdev/zeroboot) - Sub-millisecond VM sandboxes for AI agents via copy-on-write forking
 - [peters/horizon](https://github.com/peters/horizon) - GPU-accelerated terminal board that puts all your sessions on an infinite canvas
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
@@ -958,7 +959,7 @@
 - [umputun/revdiff](https://github.com/umputun/revdiff) - TUI for reviewing diffs, files, and documents with inline annotations
 - [gi-dellav/zerostack](https://github.com/gi-dellav/zerostack) - Lightweight coding agent written in Rust, optimized for memory footprint and performance
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
-- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.
+- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.
 - [peters/horizon](https://github.com/peters/horizon) - GPU-accelerated terminal board that puts all your sessions on an infinite canvas
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
@@ -987,7 +988,7 @@
 - [pnegahdar/nano](https://github.com/pnegahdar/nano) - One file. Under 200 lines. Zero dependencies. It's a coding agent.
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
-- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.
+- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.
 - [generalaction/emdash](https://github.com/generalaction/emdash) - Emdash Classic is the open-source desktop app for running coding agents in parallel. Use your favorite agents in isolated Git worktrees, locally or over SSH.
 - [jmuncor/tokentap](https://github.com/jmuncor/tokentap) - Intercept LLM API traffic and visualize token usage in a real-time terminal dashboard. Track costs,       debug prompts, and monitor context window usage across your AI development sessions.
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: AI-Driven Development
@@ -1542,6 +1543,7 @@
 
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.
 - [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) - See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.
+- [Vibra-Ingenn/Janus](https://github.com/Vibra-Ingenn/Janus) - Janus (by Vibra-Ingenn): Free single-binary Go local AI model runner & OpenAI-compatible router for Ollama, LM Studio, and GGUFs (Vulkan multi-GPU, Linux & Windows)
 - [intent-hq/intent](https://github.com/intent-hq/intent) - Open-source workspace for coding agents: specialists plan, then Claude Code, Codex & Cursor build in parallel, on your machines or in the cloud.
 - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on
 - [getpaseo/paseo](https://github.com/getpaseo/paseo) - Orchestrate multiple coding agents from desktop and mobile
@@ -2192,10 +2194,11 @@
 
 ## golang 
 
+- [Vibra-Ingenn/Janus](https://github.com/Vibra-Ingenn/Janus) - Janus (by Vibra-Ingenn): Free single-binary Go local AI model runner & OpenAI-compatible router for Ollama, LM Studio, and GGUFs (Vulkan multi-GPU, Linux & Windows)
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support
 - [animesh-94/Onboard-CLI](https://github.com/animesh-94/Onboard-CLI) - An AST-powered, local-first CLI that visualizes complex system architectures and enforces architectural boundaries via instant Git hooks.
 - [smacker/go-tree-sitter](https://github.com/smacker/go-tree-sitter) - Golang bindings for tree-sitter https://github.com/tree-sitter/tree-sitter
-- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.
+- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.
 - [fasmide/remotemoe](https://github.com/fasmide/remotemoe) - tunnels to localhost and other ssh plumbing
 - [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) - Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. If we don't have it, you probably don't need it.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
@@ -3210,6 +3213,7 @@
 - [nicorobinreal/llmspeed](https://github.com/nicorobinreal/llmspeed) - Feel how fast a local LLM runs before you buy the hardware
 - [cobanov/PS5LM](https://github.com/cobanov/PS5LM) - llama.cpp on a jailbroken PS5: run any GGUF model natively on the console, starting with Qwen 3.8
 - [aovestdipaperino/plank](https://github.com/aovestdipaperino/plank) - Feature-rich terminal coding agent in Rust for local and remote models. Gemma, Inkling, Qwen and DeepSeek on your own hardware, or any OpenAI-compatible or Anthropic endpoint. Ratatui TUI, full tool s
+- [Vibra-Ingenn/Janus](https://github.com/Vibra-Ingenn/Janus) - Janus (by Vibra-Ingenn): Free single-binary Go local AI model runner & OpenAI-compatible router for Ollama, LM Studio, and GGUFs (Vulkan multi-GPU, Linux & Windows)
 - [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) - A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.
 - [Helicone/helicone](https://github.com/Helicone/helicone) - 🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓
 - [mlc-ai/web-llm](https://github.com/mlc-ai/web-llm) - High-performance In-browser LLM Inference Engine
@@ -3242,7 +3246,7 @@
 - [withcatai/node-llama-cpp](https://github.com/withcatai/node-llama-cpp) - Run AI models locally on your machine with node.js bindings for llama.cpp. Enforce a JSON schema on the model output on the generation level
 - [MemPalace/mempalace](https://github.com/MemPalace/mempalace) - The best-benchmarked open-source AI memory system. And it's free.
 - [smol-machines/smolvm](https://github.com/smol-machines/smolvm) - An embeddable, portable, branchable virtual machine to safely run Agents locally.
-- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.
+- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
 - [arman-bd/guppylm](https://github.com/arman-bd/guppylm) - A ~9M parameter LLM that talks like a small fish.
 - [cbacary/MoDeGPT](https://github.com/cbacary/MoDeGPT) - An implementation of the MoDeGPT LLM compression from the ICLR 2025 Conference paper: Modular Decomposition For Large Language Model Compression.
@@ -3534,6 +3538,7 @@
 
 ## mcp 
 
+- [romacs-org/romacs](https://github.com/romacs-org/romacs) - A Lisp machine in Rust with native agent orchestration.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.
 - [JetBrains/koog](https://github.com/JetBrains/koog) - Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-brow
@@ -3548,7 +3553,7 @@
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 - [MemPalace/mempalace](https://github.com/MemPalace/mempalace) - The best-benchmarked open-source AI memory system. And it's free.
-- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.
+- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.
 - [wrale/mcp-server-tree-sitter](https://github.com/wrale/mcp-server-tree-sitter) - MCP Server for Tree-sitter
 - [peters/horizon](https://github.com/peters/horizon) - GPU-accelerated terminal board that puts all your sessions on an infinite canvas
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
@@ -3890,6 +3895,7 @@
 - [ZigaoWang/zigzag](https://github.com/ZigaoWang/zigzag) - Feels great. Weighs nothing. The lightweight browser for Mac.
 - [chenxiachan/textfold](https://github.com/chenxiachan/textfold) - Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text.
 - [janhq/jan](https://github.com/janhq/jan) - Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
+- [Vibra-Ingenn/Janus](https://github.com/Vibra-Ingenn/Janus) - Janus (by Vibra-Ingenn): Free single-binary Go local AI model runner & OpenAI-compatible router for Ollama, LM Studio, and GGUFs (Vulkan multi-GPU, Linux & Windows)
 - [intent-hq/intent](https://github.com/intent-hq/intent) - Open-source workspace for coding agents: specialists plan, then Claude Code, Codex & Cursor build in parallel, on your machines or in the cloud.
 - [Helicone/helicone](https://github.com/Helicone/helicone) - 🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓
 - [Oh-Sheet-Team/oh-sheet](https://github.com/Oh-Sheet-Team/oh-sheet) - Turn any song into playable piano sheet music. Paste a YouTube link or upload audio — get a PDF score. Open-source pipeline: Basic Pitch transcription, two-hand arrangement, RL-trained engraving.
@@ -4011,7 +4017,6 @@
 ## others 
 
 - [antirez/macchinazero](https://github.com/antirez/macchinazero) - Social news code used in macchinazero.com
-- [romacs-org/romacs](https://github.com/romacs-org/romacs) - 
 - [bflycomputer/pond-interface](https://github.com/bflycomputer/pond-interface) - Interface for Pond
 - [bflycomputer/vicinae](https://github.com/bflycomputer/vicinae) - A focused launcher for your desktop - native, fast, extensible
 - [SergiioB/xe-serve](https://github.com/SergiioB/xe-serve) - Standalone C++20 / Intel Level Zero LLM inference engine and OpenAI HTTP/SSE server for Intel Arc Xe2 GPUs (B50/B60/B65/B70).
@@ -4063,7 +4068,6 @@
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [aliceisjustplaying/claude-paint](https://github.com/aliceisjustplaying/claude-paint) - Teaching claudes how to paint
 - [simoneiacomino/xenolith](https://github.com/simoneiacomino/xenolith) - A pure C inference engine designed for Intel Xe-LP iGPUs and Gemma 4 26B-A4B QAT.
-- [Vibra-Ingenn/Janus](https://github.com/Vibra-Ingenn/Janus) - Janus is a API router for AI models written in Go and has a Vulkan Model runner
 - [mexicat/pdoom-video](https://github.com/mexicat/pdoom-video) - Code-rendered music video for "I'm Upping My P(doom)"
 - [devdotfast/whiteboard](https://github.com/devdotfast/whiteboard) - open-source canvas for thoughtful software design
 - [decker-edu/decker](https://github.com/decker-edu/decker) - A markdown based tool for slide deck creation.
@@ -5867,6 +5871,8 @@
 
 ## rust 
 
+- [arnaudsm/Relecture](https://github.com/arnaudsm/Relecture) - Multilingual proofreader in Rust
+- [romacs-org/romacs](https://github.com/romacs-org/romacs) - A Lisp machine in Rust with native agent orchestration.
 - [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) - HyScribe: Drop-in WordPress Rust replacement
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.
@@ -6118,6 +6124,7 @@
 - [janhq/jan](https://github.com/janhq/jan) - Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
 - [nicorobinreal/llmspeed](https://github.com/nicorobinreal/llmspeed) - Feel how fast a local LLM runs before you buy the hardware
 - [rociiu/talorys](https://github.com/rociiu/talorys) - Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no tel
+- [Vibra-Ingenn/Janus](https://github.com/Vibra-Ingenn/Janus) - Janus (by Vibra-Ingenn): Free single-binary Go local AI model runner & OpenAI-compatible router for Ollama, LM Studio, and GGUFs (Vulkan multi-GPU, Linux & Windows)
 - [TwiN/gatus](https://github.com/TwiN/gatus) - Automated developer-oriented status page with alerting and incident support
 - [ihor-sokoliuk/mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) - Private web search for AI assistants via SearXNG — supports Claude, Cursor, and any MCP client
 - [swellweb/reame](https://github.com/swellweb/reame) - CPU-first LLM inference server on llama.cpp. Runs useful models on free-tier ARM boxes; rewriting the input made it ~6x faster and more accurate than tuning the engine. MIT, benchmarks and failures in
@@ -6533,7 +6540,7 @@
 - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on
 - [umputun/revdiff](https://github.com/umputun/revdiff) - TUI for reviewing diffs, files, and documents with inline annotations
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
-- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Go coding agent: 250k+ tokens of work, 54k in context. Strips write tools from the main agent, forcing edits into disposable parallel subagents. Zero-config local or any cloud API.
+- [mlhher/late-cli](https://github.com/mlhher/late-cli) - Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.
 - [ratatui/mousefood](https://github.com/ratatui/mousefood) - Build embedded applications with Ratatui! 🧀
 - [Textualize/rich](https://github.com/Textualize/rich) - Rich is a Python library for rich text and beautiful formatting in the terminal.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
