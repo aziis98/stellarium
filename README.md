@@ -346,7 +346,7 @@
 ## C++ 
 
 - [bflycomputer/vicinae](https://github.com/bflycomputer/vicinae) - A focused launcher for your desktop - native, fast, extensible
-- [SergiioB/xe-serve](https://github.com/SergiioB/xe-serve) - Standalone C++20 / Intel Level Zero LLM inference engine and OpenAI HTTP/SSE server for Intel Arc Xe2 GPUs (B50/B60/B65/B70).
+- [SergiioB/xe-serve](https://github.com/SergiioB/xe-serve) - Standalone C++20 / Intel Level-Zero LLM inference engine with native EXL3 & XeBit support for Intel Arc Battlemage Xe2 GPUs (B570/B580/Pro B50/B60/B65/B65 Super/B70).
 - [rizagp/inferzero](https://github.com/rizagp/inferzero) - inferzero
 - [SRSWTI/knivesysl-xe](https://github.com/SRSWTI/knivesysl-xe) - Native Intel Xe2 LLM inference: SYCL/DPAS kernels, paged KV, prefix caching, continuous batching, and XMX packed prefill
 - [RiccardoSottini/AffrescoUI](https://github.com/RiccardoSottini/AffrescoUI) - Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI.
@@ -617,7 +617,6 @@
 ## Fluent 
 
 - [an-anime-team/an-anime-game-launcher](https://github.com/an-anime-team/an-anime-game-launcher) - An Anime Game launcher for Linux with telemetry disabling
-- [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 
 ## Fortran 
 
@@ -682,7 +681,7 @@
 - [gokcehan/lf](https://github.com/gokcehan/lf) - Terminal file manager
 - [go-webgpu/webgpu](https://github.com/go-webgpu/webgpu) - Zero-CGO WebGPU bindings for Go — GPU-accelerated graphics and compute in pure Go
 - [gogpu/wgpu](https://github.com/gogpu/wgpu) - Pure Go WebGPU Implementation
-- [KaijuEngine/kaiju](https://github.com/KaijuEngine/kaiju) - General purpose 3D and 2D game engine for both artists, and AI / agentic game creation
+- [KaijuEngine/kaiju](https://github.com/KaijuEngine/kaiju) - Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted game development, built-in MCP server and Lua automation.
 - [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) - Weighs the soul of incoming HTTP requests to stop AI crawlers
 - [opencloud-eu/opencloud](https://github.com/opencloud-eu/opencloud) - 🌤️ OpenCloud is the open source platform for file management, sharing and collaboration. Simple and sovereign.
 - [element-hq/dendrite](https://github.com/element-hq/dendrite) - Dendrite is a second-generation Matrix homeserver written in Go!
@@ -2250,7 +2249,7 @@
 - [AntigmaLabs/ante](https://github.com/AntigmaLabs/ante) - Ghost in your shell. Ante is a self-contained agent harness with a highly optimized core. It works like Claude Code or Codex, with none of their dependencies or model constraints.
 - [jjo/drm-colortemp](https://github.com/jjo/drm-colortemp) - DRM Color Temperature Control for COSMIC DE (workaround)
 - [model-checking/kani](https://github.com/model-checking/kani) - A model checker for Rust programs.
-- [friendlymatthew/slurpjson](https://github.com/friendlymatthew/slurpjson) - slurp through json using webgpu compute shaders
+- [friendlymatthew/slurpjson](https://github.com/friendlymatthew/slurpjson) - Slurp through json using webgpu compute shaders
 - [hgaiser/moonshine](https://github.com/hgaiser/moonshine) - Headless streaming server for Moonlight clients, written in Rust.
 - [tokio-rs/topcoat](https://github.com/tokio-rs/topcoat) - A batteries-included framework for building web apps
 - [leptos-rs/leptos](https://github.com/leptos-rs/leptos) - Build fast web applications with Rust.
@@ -2557,6 +2556,7 @@
 - [purton-tech/barricade](https://github.com/purton-tech/barricade) - Quickly add user registration and logon to any application
 - [XAMPPRocky/tokei](https://github.com/XAMPPRocky/tokei) - Count your code, quickly.
 - [ekzhang/percival](https://github.com/ekzhang/percival) - 📝 Web-based, reactive Datalog notebooks for data analysis and visualization
+- [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 - [zee-editor/zee](https://github.com/zee-editor/zee) - A modern text editor for the terminal written in Rust
 - [espanso/espanso](https://github.com/espanso/espanso) - A Privacy-first, Cross-platform Text Expander written in Rust
 - [rust-lang/mdBook](https://github.com/rust-lang/mdBook) - Create book from markdown files. Like Gitbook but implemented in Rust
@@ -2929,7 +2929,7 @@
 - [elematic/heximal](https://github.com/elematic/heximal) - Heximal is a web-based interactive document and notebook system
 - [jscoq/jscoq](https://github.com/jscoq/jscoq) - A port of Coq to Javascript -- Run Coq in your Browser
 - [getmaxun/maxun](https://github.com/getmaxun/maxun) - Turn any website into a structured API. Extract, automate, search and monitor the web.
-- [NangoHQ/nango](https://github.com/NangoHQ/nango) - Connect your agents to 1,600+ APIs.
+- [NangoHQ/nango](https://github.com/NangoHQ/nango) - Connect your agents to 1,800+ APIs.
 - [jeremyben/json-server-auth](https://github.com/jeremyben/json-server-auth) - Authentication & Authorization flow for JSON Server
 - [react-gjs/renderer](https://github.com/react-gjs/renderer) - A React renderer for the Gnome JS. It provides components and methods allowing to use React to build native Gnome GTK applications.
 - [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) - The easiest way to run WireGuard VPN + Web-based Admin UI.
