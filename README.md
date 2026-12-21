@@ -345,6 +345,7 @@
 
 ## C++ 
 
+- [gufo-org/gufo](https://github.com/gufo-org/gufo) - The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, 32 to 192 GiB. Text, embedding, speech, image, video and music models in one binary, with OpenAI-comp
 - [chromiumembedded/cef](https://github.com/chromiumembedded/cef) - Chromium Embedded Framework (CEF). A simple framework for embedding Chromium-based browsers in other applications.
 - [LanguageMachines/timbl](https://github.com/LanguageMachines/timbl) - TiMBL implements several memory-based learning algorithms.
 - [bflycomputer/vicinae](https://github.com/bflycomputer/vicinae) - A focused launcher for your desktop - native, fast, extensible
@@ -2646,6 +2647,7 @@
 
 ## Shell 
 
+- [peonist-ai/halogen-flash-server](https://github.com/peonist-ai/halogen-flash-server) - Local inference that behaves like a frontier API: Qwen3.8-Flash-Next on AMD Strix Halo plus small NPU models, over the OpenAI and Anthropic APIs on one port.
 - [Dosperado74/ollarc-intel](https://github.com/Dosperado74/ollarc-intel) - Latest Ollama, accelerated on Intel Arc & Xe iGPUs via SYCL/oneAPI – auto-rebuilt for every upstream release. Docker + Open WebUI ready.
 - [vivekhaldar/seed](https://github.com/vivekhaldar/seed) - A seed agent: the smallest starting point from which an agent can grow
 - [bwya77/vscode-dark-islands](https://github.com/bwya77/vscode-dark-islands) - VSCode theme based off the easemate IDE and Jetbrains islands theme
@@ -3031,7 +3033,7 @@
 - [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ads & trackers blocking DNS server
 - [graphql-compose/graphql-compose-mongoose](https://github.com/graphql-compose/graphql-compose-mongoose) - Mongoose model converter to GraphQL types with resolvers for graphql-compose https://github.com/nodkz/graphql-compose
 - [upscayl/upscayl](https://github.com/upscayl/upscayl) - 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
-- [kitajs/html](https://github.com/kitajs/html) - 🏛️ Super fast JSX runtime to generate HTML strings that works everywhere. If it supports string we got you covered.
+- [kitajs/html](https://github.com/kitajs/html) - 🐢 The fastest server-side JSX runtime. JSX that compiles to plain strings, not a virtual DOM. No diffing and no serialization.
 - [tsconfig/bases](https://github.com/tsconfig/bases) - Hosts TSConfigs to extend in a TypeScript app, tuned to a particular runtime environment
 - [honojs/hono](https://github.com/honojs/hono) - Web framework built on Web Standards
 - [nicojs/typed-html](https://github.com/nicojs/typed-html) - TypeSafe HTML templates using TypeScript. No need to learn a template library.
