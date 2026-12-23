@@ -510,6 +510,7 @@
 
 ## ai-agents 
 
+- [mr-karan/paraph](https://github.com/mr-karan/paraph) - Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.
 - [facebookresearch/swe-sweep](https://github.com/facebookresearch/swe-sweep) - How many bugs can LMs find & fix in large codebases?
 - [romacs-org/romacs](https://github.com/romacs-org/romacs) - The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like.
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
@@ -981,6 +982,7 @@
 
 ## cli 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -1177,6 +1179,8 @@
 
 ## compiler 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
+- [vjeux/slean](https://github.com/vjeux/slean) - A faster, drop-in Lean 4 toolchain across every version — it just works.
 - [gluon-lang/gluon](https://github.com/gluon-lang/gluon) - A static, type inferred and embeddable language written in Rust.
 - [gossamer-lang/gossamer](https://github.com/gossamer-lang/gossamer) - The Gossamer programming language and tooling
 - [morrow-lang/morrow-native](https://github.com/morrow-lang/morrow-native) - Archived v1 prototype of Morrow (standalone Cranelift native/actor compiler). Active development moved to morrow-lang/morrow.
@@ -3215,6 +3219,7 @@
 
 ## llm 
 
+- [urakozz/intel-arc-inference-server](https://github.com/urakozz/intel-arc-inference-server) - Not another fork. Superb LLM inference for Intel Arc Pro B70 | 50+% Strata/vLLM 🔥| 5x llama.cpp 💩| Qwen 4 | Qwen-Flash-Next | Qwen 3.8 27B | Inkling 2 Mini
 - [peonist-ai/halogen-flash-server](https://github.com/peonist-ai/halogen-flash-server) - Local inference that behaves like a frontier API: Qwen3.8-Flash-Next on AMD Strix Halo plus small NPU models, over the OpenAI and Anthropic APIs on one port.
 - [gufo-org/gufo](https://github.com/gufo-org/gufo) - The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, 32 to 192 GiB. Text, embedding, speech, image, video and music models in one binary, with OpenAI-comp
 - [facebookresearch/swe-sweep](https://github.com/facebookresearch/swe-sweep) - How many bugs can LMs find & fix in large codebases?
@@ -3489,6 +3494,7 @@
 
 ## markdown 
 
+- [mr-karan/paraph](https://github.com/mr-karan/paraph) - Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.
 - [bruits/satteri](https://github.com/bruits/satteri) - High-performance Markdown and MDX processing for the JavaScript ecosystem
 - [ApostropheEditor/Apostrophe](https://github.com/ApostropheEditor/Apostrophe) - Mirror of
 - [haiwen/seafile](https://github.com/haiwen/seafile) - Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views
@@ -3557,6 +3563,7 @@
 
 ## mcp 
 
+- [mr-karan/paraph](https://github.com/mr-karan/paraph) - Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.
 - [romacs-org/romacs](https://github.com/romacs-org/romacs) - The Everything Program. Agent Native, Emacs Lisp and Smalltalk-like.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
@@ -4200,7 +4207,7 @@
 - [kenforthewin/atomic-editor](https://github.com/kenforthewin/atomic-editor) - CodeMirror 6 markdown editor with Obsidian-style inline live preview.
 - [heavyrain266/colourspace](https://github.com/heavyrain266/colourspace) - A pragmatic set of modern colour space transforms
 - [hatchet-dev/durable-execution-the-hard-way](https://github.com/hatchet-dev/durable-execution-the-hard-way) - Set up a durable execution engine from scratch using Postgres with no dependencies.
-- [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) - See, hear, and interact on your local devices.
+- [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) - See, hear and speak while thinking and acting.
 - [argustek/Argus](https://github.com/argustek/Argus) - Desktop AI coding assistant that never gets stuck – multi‑agent collaboration with automatic recovery.
 - [0-AI-UG/cate](https://github.com/0-AI-UG/cate) - An infinite zoomable canvas for coding. Editor, terminal, and browser panels in a spatial workspace.
 - [Edu4rdSHL/Strata](https://github.com/Edu4rdSHL/Strata) - A robust GNOME clipboard manager with a Rust daemon backend
@@ -5437,6 +5444,7 @@
 
 ## programming-language 
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [zamdzhiev/Qimaera](https://github.com/zamdzhiev/Qimaera) - Idris libraries for hybrid classical-quantum programming
 - [gluon-lang/gluon](https://github.com/gluon-lang/gluon) - A static, type inferred and embeddable language written in Rust.
 - [gossamer-lang/gossamer](https://github.com/gossamer-lang/gossamer) - The Gossamer programming language and tooling
@@ -5896,6 +5904,8 @@
 
 ## rust 
 
+- [mr-karan/paraph](https://github.com/mr-karan/paraph) - Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.
+- [vjeux/slean](https://github.com/vjeux/slean) - A faster, drop-in Lean 4 toolchain across every version — it just works.
 - [erweixin/RaTeX](https://github.com/erweixin/RaTeX) - &gt;99.5% KaTeX syntax coverage. LaTeX math renderer in pure Rust. No JavaScript, no WebView, no DOM. One Rust core → iOS, Android, Flutter, Web, PNG. C ABI · WASM · Server-side PNG/SVG.
 - [lucapersichini/carillon](https://github.com/lucapersichini/carillon) - Run a large mixture-of-experts model (Qwen3.6-35B-A3B) on a ring of ordinary CPU-only PCs, with a chat interface and a coding agent. Rust, MIT.
 - [arnaudsm/Relecture](https://github.com/arnaudsm/Relecture) - Multilingual proofreader in Rust
@@ -6145,6 +6155,7 @@
 
 ## self-hosted 
 
+- [mr-karan/paraph](https://github.com/mr-karan/paraph) - Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.
 - [Dosperado74/ollarc-intel](https://github.com/Dosperado74/ollarc-intel) - Latest Ollama, accelerated on Intel Arc & Xe iGPUs via SYCL/oneAPI – auto-rebuilt for every upstream release. Docker + Open WebUI ready.
 - [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) - HyScribe: Drop-in WordPress Rust replacement
 - [sudotea/Typserif](https://github.com/sudotea/Typserif) - Typserif is a self-hosted collaborative web editor for Typst.
@@ -6310,6 +6321,7 @@
 
 ## sqlite 
 
+- [mr-karan/paraph](https://github.com/mr-karan/paraph) - Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.
 - [simonw/datasette](https://github.com/simonw/datasette) - An open source multi-tool for exploring and publishing data
 - [FuzzyGrim/Yamtrack](https://github.com/FuzzyGrim/Yamtrack) - A self hosted media tracker.
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) - Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla
@@ -6851,6 +6863,7 @@
 
 ## vue 
 
+- [mr-karan/paraph](https://github.com/mr-karan/paraph) - Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.
 - [damianstasik/vue-svg-loader](https://github.com/damianstasik/vue-svg-loader) - 🔨 webpack loader that lets you use SVG files as Vue components
 - [xyflow/xyflow](https://github.com/xyflow/xyflow) - React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow.dev) and Vue (https://vueflow.dev). Read
 - [getmeli/meli](https://github.com/getmeli/meli) - Platform for deploying static sites and frontend applications easily. Automatic SSL, deploy previews, reverse proxy, and more.
