@@ -5,6 +5,7 @@
 
 ## Contents
 
+- [Agda](#agda)
 - [Assembly](#assembly)
 - [Astro](#astro)
 - [Brainfuck](#brainfuck)
@@ -106,6 +107,10 @@
 - [Wren](#wren)
 - [Zig](#zig)
 - [sed](#sed)
+
+## Agda 
+
+- [HoTT/M-types](https://github.com/HoTT/M-types) - A formalization of M-types in Agda
 
 ## Assembly 
 
@@ -1239,7 +1244,6 @@
 - [karpathy/convnetjs](https://github.com/karpathy/convnetjs) - Deep Learning in Javascript. Train Convolutional Neural Networks (or ordinary ones) in your browser.
 - [leaningtech/webvm](https://github.com/leaningtech/webvm) - Virtual Machine for the Web
 - [lennart-finke/knottingham](https://github.com/lennart-finke/knottingham) - A Tool for Drawing Pretty Knots.
-- [typicode/mistcss](https://github.com/typicode/mistcss) - Create visual components for React without JavaScript or TypeScript.  Leverage native HTML and CSS. It's an alternative to CSS-in-JS and CSS modules.
 - [will-moss/erin](https://github.com/will-moss/erin) - Self-hostable TikTok feed for your media. Make a TikTok feed with your own images and videos
 - [Nozbe/microfuzz](https://github.com/Nozbe/microfuzz) - A tiny, simple, fast JS fuzzy search library
 - [szymonkaliski/cartographist](https://github.com/szymonkaliski/cartographist) - experimental web browser optimized for rabbit-holing
@@ -1692,6 +1696,7 @@
 
 ## Others 
 
+- [anomalyco/bleed](https://github.com/anomalyco/bleed) - A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
 - [hanulso78/mytcl-release](https://github.com/hanulso78/mytcl-release) - MyTcl: a Tcl/Tk IDE for Windows and Linux with a debugger, profiler, form designer, completion and checks; built-in support for ns-2 scripts: run, debug, topology, parameter sweeps.
 - [intel/intel-one-mono](https://github.com/intel/intel-one-mono) - Intel One Mono font repository
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices
@@ -2173,7 +2178,6 @@
 - [belluzj/fantasque-sans](https://github.com/belluzj/fantasque-sans) - A font family with a great monospaced variant for programmers.
 - [phfaist/pylatexenc](https://github.com/phfaist/pylatexenc) - Simple LaTeX parser providing latex-to-unicode and unicode-to-latex conversion
 - [zensoup/ulauncher-unicode](https://github.com/zensoup/ulauncher-unicode) - A Ulauncher extension for searching unicode characters and copying them to the clipboard.
-- [the-moonwitch/Cozette](https://github.com/the-moonwitch/Cozette) - A bitmap programming font optimized for coziness 💜
 - [pywkm/ulauncher-spotify](https://github.com/pywkm/ulauncher-spotify) - Ulauncher extension for controlling Spotify
 - [apenwarr/redo](https://github.com/apenwarr/redo) - Smaller, easier, more powerful, and more reliable than make.  An implementation of djb's redo.
 - [aceto/aceto](https://github.com/aceto/aceto) - A programming language based on a 2D Hilbert curve grid
@@ -2238,7 +2242,7 @@
 ## Rust 
 
 - [sunmodza/picgrep](https://github.com/sunmodza/picgrep) - Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS & Windows. &lt;6 ms capture, MCP for coding agents, instant takeover, any model.
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.
 - [mr-karan/paraph](https://github.com/mr-karan/paraph) - Google Docs-style collaboration for Markdown, self-hosted. Real-time co-editing, comments, suggest mode and approvals, with MCP for AI agents. One Rust binary.
 - [vjeux/slean](https://github.com/vjeux/slean) - A faster, drop-in Lean 4 toolchain across every version — it just works.
 - [anthropics/rattle](https://github.com/anthropics/rattle) - 
@@ -2251,7 +2255,7 @@
 - [voidzero-dev/vite-task](https://github.com/voidzero-dev/vite-task) - Task runner for Vite+
 - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) - OpenCode (Rune) desktop client and embeddable Rune session crates
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
-- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.
 - [mun-lang/mun](https://github.com/mun-lang/mun) - Source code for the Mun language and runtime.
 - [zortax/zgui](https://github.com/zortax/zgui) - reactive, retained rust ui framework
 - [expo/exact](https://github.com/expo/exact) - Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
@@ -2472,6 +2476,7 @@
 - [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) - An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime
 - [trynova/nova](https://github.com/trynova/nova) - JS engine lolz
 - [thomasschafer/scooter](https://github.com/thomasschafer/scooter) - Interactive find-and-replace in the terminal
+- [typicode/kachi](https://github.com/typicode/kachi) - A design system in plain CSS, checked, with typed React components
 - [connorskees/grass](https://github.com/connorskees/grass) - A Sass compiler written purely in Rust
 - [bootc-dev/bootc](https://github.com/bootc-dev/bootc) - Boot and upgrade via container images
 - [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) - Empowering everyone to host fast and efficient Minecraft servers
@@ -2631,6 +2636,7 @@
 - [turnage/valora](https://github.com/turnage/valora) - painting by functions
 - [nachoparker/dutree](https://github.com/nachoparker/dutree) - a tool to analyze file system usage written in Rust
 - [Canop/broot](https://github.com/Canop/broot) - A new way to see and navigate directory trees
+- [the-moonwitch/Cozette](https://github.com/the-moonwitch/Cozette) - A bitmap programming font optimized for coziness 💜
 - [fschutt/azul](https://github.com/fschutt/azul) - Desktop GUI Framework
 - [wasmerio/wasmer](https://github.com/wasmerio/wasmer) - 🚀 Fast and lightweight sandboxes for your apps and AI agents
 - [denoland/deno](https://github.com/denoland/deno) - A modern runtime for JavaScript and TypeScript.
@@ -2779,6 +2785,7 @@
 
 ## TypeScript 
 
+- [cloudflare/computer](https://github.com/cloudflare/computer) - Give your agent a computer 👾
 - [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus) - The unified toolchain and entry point for web development.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone
 - [satorijs/satori](https://github.com/satorijs/satori) - The Universal Messenger Protocol
